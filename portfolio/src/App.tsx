@@ -6,14 +6,15 @@ import Projects from "./components/Projects";
 import Timeline from "./components/Timeline";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
-import { Analytics } from "@vercel/analytics/next"
+import { inject } from '@vercel/analytics';
+
+inject();
 
 export default function App() {
   return (
     <>
       <Header />
       <main>
-        <Analytics />
         <Hero />
         <About />
         <Skills />
