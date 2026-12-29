@@ -15,7 +15,7 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    id: "wallgo", name: "WallGo", kind: "fullstack", status: "in-progress",
+    id: "wallgo", name: "WallGo", kind: "fullstack", status: "completed",
     summary: {
       en: "A full-stack social media platform where people share posts and reels, join groups, follow pages and chat in real time.",
       fr: "Une plateforme sociale full-stack : publications, reels, groupes, pages, et messagerie en temps réel.",
