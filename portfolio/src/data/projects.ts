@@ -1,6 +1,6 @@
 import type { L } from "../lib/i18n";
 
-export type ProjectKind = "fullstack" | "cms";
+export type ProjectKind = "fullstack" | "cms" | "library";
 export interface Project {
   id: string;
   name: string;
@@ -23,7 +23,7 @@ export const projects: Project[] = [
     },
     features: ["Posts, reels, groups and pages", "Notifications and search", "Real-time messaging", "REST API consumed by a typed React client"],
     stack: ["Laravel API", "React", "TypeScript", "Tailwind CSS", "PostgreSQL"],
-    repo:"https://github.com/abderrahim1210/wallgo"
+    repo: "https://github.com/abderrahim1210/wallgo",
   },
   {
     id: "pixora", name: "Pixora", kind: "fullstack", status: "completed",
@@ -34,7 +34,18 @@ export const projects: Project[] = [
     },
     features: ["Google OAuth sign-in", "Server-side image processing with Intervention Image", "Cloud media storage and delivery via Cloudinary"],
     stack: ["Laravel", "React", "MySQL", "Cloudinary", "Intervention Image", "Google OAuth"],
-    repo:"https://github.com/abderrahim1210/pixora"
+    repo: "https://github.com/abderrahim1210/pixora"
+  },
+  {
+    id: "goalerts", name: "goAlerts", kind: "library", status: "completed",
+    summary: {
+      en: "A tiny open-source library for promise-based alerts and form dialogs, published on npm.",
+      fr: "Une petite bibliothèque open source d'alertes et de formulaires en dialogue, publiée sur npm.",
+      ar: "مكتبة صغيرة مفتوحة المصدر للتنبيهات ونماذج الحوار، منشورة على npm.",
+    },
+    features: ["Promise-based API", "Form dialogs with async validation", "Light and dark themes", "Zero dependencies"],
+    stack: ["TypeScript", "CSS", "npm"],
+    repo: "https://github.com/abderrahim1210/goalerts",
   },
   {
     id: "iwaco", name: "IWACO Showcase & Catalog", kind: "fullstack", status: "completed",
@@ -45,7 +56,7 @@ export const projects: Project[] = [
     },
     features: ["Dynamic product catalog", "Structured SCSS on top of Bootstrap", "Laravel back end with a MariaDB database"],
     stack: ["Laravel", "React", "SCSS", "Bootstrap", "MariaDB"],
-    repo:"https://github.com/abderrahim1210/iwaco"
+    repo: "https://github.com/abderrahim1210/iwaco"
   },
   {
     id: "deluxeupload", name: "DeluxeUpload", kind: "fullstack", status: "completed",
@@ -56,7 +67,7 @@ export const projects: Project[] = [
     },
     features: ["File upload and storage", "Sharing flow", "Plain PHP and JavaScript, no framework"],
     stack: ["PHP", "JavaScript"],
-    repo:"https://github.com/abderrahim1210/deluxeupload"
+    repo: "https://github.com/abderrahim1210/deluxeupload"
   },
   {
     id: "bookly", name: "Bookly", kind: "cms", status: "prototype",
@@ -67,7 +78,7 @@ export const projects: Project[] = [
     },
     features: ["Product catalog and cart", "Checkout flow", "Store configuration in WooCommerce"],
     stack: ["WordPress", "WooCommerce"],
-    repo:"https://github.com/abderrahim1210"
+    repo: "https://github.com/abderrahim1210"
   },
 ];
 
@@ -79,4 +90,5 @@ export const statusLabel: Record<Project["status"], L> = {
 export const kindLabel: Record<ProjectKind, L> = {
   fullstack: { en: "Full-stack", fr: "Full-stack", ar: "Full-Stack" },
   cms: { en: "CMS / e-commerce", fr: "CMS / e-commerce", ar: "CMS / تجارة إلكترونية" },
+  library: { en: "Library", fr: "Bibliothèque", ar: "مكتبة برمجية" },
 };
