@@ -13,7 +13,6 @@ export default function Hero() {
       <div className="mt-8 flex flex-wrap gap-3">
         <a href="#projects" className="btn btn-primary">{t(ui.hero.viewProjects)}</a>
         <a href="#contact" className="btn btn-ghost">{t(ui.hero.contactMe)}</a>
-        <a href={profile.cvUrl} download className="btn btn-ghost">{t(ui.hero.downloadCv)}</a>
       </div>
       <ul className="mt-12 flex flex-wrap gap-2" aria-label="Core technologies">
         {highlights.map((h) => <li key={h} className="chip">{h}</li>)}
